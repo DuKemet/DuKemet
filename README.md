@@ -39,5 +39,5 @@ These widgets update automatically to show your overall coding activity across G
 
 ### 📫 Let's Connect
 
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- **Email:** your.email@example.com
+- **LinkedIn:** [linkedin.com/in/vedant]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/vedant-naikwadi-28110b295/))
+- **Email:** vedantnaikwadi18@gmail.com
