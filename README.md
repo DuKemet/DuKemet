@@ -1,4 +1,4 @@
-# Hi there, I'm <Your Name> 👋
+# Hi there, I'm Vedant 👋
 
 I am a full-stack developer focused on building scalable web applications and exploring intelligent systems.
 
